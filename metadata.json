@@ -1,0 +1,6 @@
+{
+  "name": "旅途誌 — 旅遊行程規劃",
+  "description": "直覺的多日旅遊行程規劃工具，支援時間、地點與備註管理，以及流暢的拖拉排序功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
